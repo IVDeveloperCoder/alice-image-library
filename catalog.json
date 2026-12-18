@@ -23,6 +23,22 @@
       "group": "twelve",
       "file": "Thanksgiving.zip",
       "preview": "previews/Thanksgiving-preview.png"
+    },
+    {
+      "id": "Christmas-12",
+      "name": "Christmas",
+      "version": 1,
+      "group": "twelve",
+      "file": "Christmas.zip",
+      "preview": "previews/Christmas-preview.png"
+    },
+    {
+      "id": "ChristmasGift-12",
+      "name": "Christmas Gift",
+      "version": 1,
+      "group": "twelve",
+      "file": "ChristmasGift.zip",
+      "preview": "previews/ChristmasGift-preview.png"
     }
   ]
 }
